@@ -1,0 +1,33 @@
+# HBuilderX 编译产物与本地设置
+unpackage/
+.hbuilderx/
+.vite/
+unpackage_cache/
+
+# 依赖与构建缓存
+node_modules/
+dist/
+.cache/
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# 签名证书与本地密钥，禁止提交
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+key.properties

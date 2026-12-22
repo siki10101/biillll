@@ -1,0 +1,75 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^qiun-data-charts$": "@/uni_modules/qiun-data-charts/components/qiun-data-charts/qiun-data-charts.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/bill/bill",
+      "style": {
+        "navigationBarTitleText": "账单",
+        "app-plus": {
+          "softinputMode": "adjustResize"
+        }
+      }
+    },
+    {
+      "path": "pages/category/category",
+      "style": {
+        "navigationBarTitleText": "分类",
+        "app-plus": {
+          "softinputMode": "adjustResize"
+        }
+      }
+    },
+    {
+      "path": "pages/stats/stats",
+      "style": {
+        "navigationBarTitleText": "统计"
+      }
+    },
+    {
+      "path": "pages/mine/mine",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "app-plus": {
+          "softinputMode": "adjustResize"
+        }
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "暖账",
+    "navigationBarBackgroundColor": "#FFF6EC",
+    "backgroundColor": "#FFF6EC"
+  },
+  "tabBar": {
+    "color": "#A38F7C",
+    "selectedColor": "#F5A65B",
+    "backgroundColor": "#FFFDF9",
+    "borderStyle": "white",
+    "height": "52px",
+    "fontSize": "13px",
+    "list": [
+      {
+        "pagePath": "pages/bill/bill",
+        "text": "账单"
+      },
+      {
+        "pagePath": "pages/category/category",
+        "text": "分类"
+      },
+      {
+        "pagePath": "pages/stats/stats",
+        "text": "统计"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  }
+}
